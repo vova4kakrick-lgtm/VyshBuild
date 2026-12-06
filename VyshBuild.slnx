@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/FileAnalysisService/">
+    <Project Path="FileAnalysisService/FileAnalysisService.Host/FileAnalysisService.Host.csproj" />
+    <Project Path="FileAnalysisService/FileAnalysisService.Infrastructure/FileAnalysisService.Infrastructure.csproj" />
+    <Project Path="FileAnalysisService/FileAnalysisService.Models/FileAnalysisService.Models.csproj" />
+    <Project Path="FileAnalysisService/FileAnalysisService.Presentation/FileAnalysisService.Presentation.csproj" />
+    <Project Path="FileAnalysisService/FileAnalysisService.UseCases/FileAnalysisService.UseCases.csproj" />
+  </Folder>
+  <Folder Name="/FileStoringService/">
+    <Project Path="FileStoringService/FileStoringService.Host/FileStoringService.Host.csproj" />
+    <Project Path="FileStoringService/FileStoringService.Infrastructure/FileStoringService.Infrastructure.csproj" />
+    <Project Path="FileStoringService/FileStoringService.Models/FileStoringService.Models.csproj" />
+    <Project Path="FileStoringService/FileStoringService.Presentation/FileStoringService.Presentation.csproj" />
+    <Project Path="FileStoringService/FileStoringService.UseCases/FileStoringService.UseCases.csproj" />
+  </Folder>
+</Solution>
