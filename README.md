@@ -73,5 +73,5 @@ Analyze пишет в лог ход каждой сборки (OK/FAIL по ка
   - `ReportsEndpoints.cs`
   - `FileAnalysisDbContext.cs`
   - `FileStoringDbContext.cs`
-
+- запушил код в репу.
 Остальное сделано мной.
